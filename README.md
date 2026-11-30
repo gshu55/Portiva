@@ -8,11 +8,11 @@ Portiva 2 是 SSH / SFTP 桌面客户端，源码不公开。本仓库用于安�
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows x64 | ZIP，解压后运行 `portiva2.exe` |
+| Windows x64 | EXE 安装版，或 ZIP 便携版 |
 | Linux AMD64 / ARM64 | DEB 或 TAR.GZ |
 | macOS Apple Silicon | DMG 或 APP.TAR.GZ |
 
-每个版本均提供 `SHA256SUMS.txt`。2.x 的应用内更新继续使用本仓库的 `update-v2.json`；旧版 `latest.json` 保留 1.x 的更新信息。
+校验值见发行附件中的 `SHA256SUMS.txt`；v2.0.2 补发的 Windows 安装版另见 `SHA256SUMS-windows-installer.txt`。2.x 的应用内更新继续使用本仓库的 `update-v2.json`；旧版 `latest.json` 保留 1.x 的更新信息。
 
 Linux 官方构建以 Ubuntu 24.04 / glibc 2.39 为基线；macOS 最低为 13。macOS 应用使用 ad-hoc 签名，尚未经过 Apple 公证。
 
