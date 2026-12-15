@@ -4,7 +4,7 @@ Portiva 是桌面网络工具，集成 SSH、SFTP、本地终端、串口终端�
 
 ## 下载
 
-Windows x64 用户可手动下载 [Portiva v2.0.13](https://github.com/gshu55/Portiva/releases/tag/v2.0.13)。其他平台和应用内自动更新继续使用 [跨平台版 v2.0.12](https://github.com/gshu55/Portiva/releases/tag/v2.0.12)。
+Windows x64 用户可下载 [Portiva v2.0.13](https://github.com/gshu55/Portiva/releases/tag/v2.0.13)，已安装 2.x 的用户也可在「设置 → 关于 → 软件更新」中检查更新。Linux 和 macOS 用户请继续使用 [v2.0.12](https://github.com/gshu55/Portiva/releases/tag/v2.0.12)。
 
 | 平台 | 版本 | 下载 |
 | --- | --- | --- |
