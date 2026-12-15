@@ -1,16 +1,16 @@
 # Portiva
 
-Portiva 2 是桌面网络工具，集成 SSH、SFTP、本地终端、串口终端、局域网扫描、DHCPv4 和 HTTP 请求。本仓库提供安装包、更新清单和发布说明。
+Portiva 是桌面网络工具，集成 SSH、SFTP、本地终端、串口终端、局域网扫描、DHCPv4 和 HTTP 请求。本仓库提供安装包、更新清单和发布说明。
 
 ## 下载
 
-请从 [最新正式版](https://github.com/gshu55/Portiva/releases/latest) 下载安装包。
+Windows x64 用户可手动下载 [Portiva v2.0.13](https://github.com/gshu55/Portiva/releases/tag/v2.0.13)。其他平台和应用内自动更新继续使用 [跨平台版 v2.0.12](https://github.com/gshu55/Portiva/releases/tag/v2.0.12)。
 
-| 平台 | 安装包 |
-| --- | --- |
-| Windows x64 | EXE 安装版，或 ZIP 便携版 |
-| Linux AMD64 / ARM64 | DEB 或 TAR.GZ |
-| macOS Apple Silicon | DMG 或 APP.TAR.GZ |
+| 平台 | 版本 | 下载 |
+| --- | --- | --- |
+| Windows x64 | v2.0.13 | [EXE 安装版](https://github.com/gshu55/Portiva/releases/download/v2.0.13/Portiva_2.0.13_windows_x64-setup.exe) · [ZIP 便携版](https://github.com/gshu55/Portiva/releases/download/v2.0.13/Portiva_2.0.13_windows_x64.zip) |
+| Linux AMD64 / ARM64 | v2.0.12 | [DEB 和 TAR.GZ](https://github.com/gshu55/Portiva/releases/tag/v2.0.12) |
+| macOS Apple Silicon | v2.0.12 | [DMG 和 APP.TAR.GZ](https://github.com/gshu55/Portiva/releases/tag/v2.0.12) |
 
 校验值见发行附件中的 `SHA256SUMS.txt`；v2.0.2 补发的 Windows 安装版另见 `SHA256SUMS-windows-installer.txt`。2.x 的应用内更新继续使用本仓库的 `update-v2.json`；旧版 `latest.json` 保留 1.x 的更新信息。
 
@@ -18,7 +18,13 @@ Linux 官方构建以 Ubuntu 24.04 / glibc 2.39 为基线；macOS 最低为 13�
 
 ## 版本与源码
 
-Portiva 2 的源码不在此仓库发布，第三方组件保留各自的许可证。Portiva 1.x 的源码和原有许可证保留在对应的 `v1.*` 历史标签中。
+Portiva 2.x 的源码不在此仓库发布，第三方组件保留各自的许可证。Portiva 1.x 的源码和原有许可证保留在对应的 `v1.*` 历史标签中。
+
+## 2.0.13 更新（Windows x64）
+
+应用名称统一为 Portiva，工作台新增深浅两套玻璃主题。深色界面采用黑灰配色，终端深色预设也换成了黑灰底色。已保存的主机每行都可直接点击垃圾桶图标，核对连接地址后确认删除。启动页的快捷键直接显示在背景图上，支持点击操作。搜索和复制的菜单文字也更简洁。
+
+[完整发布说明](docs/releases/v2.0.13.md)
 
 ## 2.0.12 更新
 
