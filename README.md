@@ -1,24 +1,30 @@
 # Portiva
 
-Portiva 是桌面网络工具，集成 SSH、SFTP、本地终端、串口终端、局域网扫描、DHCPv4 和 HTTP 请求。本仓库提供安装包、更新清单和发布说明。
+Portiva 是桌面网络工具，集成 SSH、SFTP、SSH 代理、本地终端、串口终端、局域网扫描、DHCPv4 和 HTTP 请求。本仓库提供安装包、更新清单和发布说明。
 
 ## 下载
 
-Windows x64 用户可下载 [Portiva v2.0.13](https://github.com/gshu55/Portiva/releases/tag/v2.0.13)，已安装 2.x 的用户也可在「设置 → 关于 → 软件更新」中检查更新。Linux 和 macOS 用户请继续使用 [v2.0.12](https://github.com/gshu55/Portiva/releases/tag/v2.0.12)。
+Windows x64 用户可下载 [Portiva v2.0.14](https://github.com/gshu55/Portiva/releases/tag/v2.0.14)，已安装 2.x 的用户也可在「设置 → 关于 → 软件更新」中检查更新。Linux 和 macOS 用户请继续使用 [v2.0.12](https://github.com/gshu55/Portiva/releases/tag/v2.0.12)。
 
 | 平台 | 版本 | 下载 |
 | --- | --- | --- |
-| Windows x64 | v2.0.13 | [EXE 安装版](https://github.com/gshu55/Portiva/releases/download/v2.0.13/Portiva_2.0.13_windows_x64-setup.exe) · [ZIP 便携版](https://github.com/gshu55/Portiva/releases/download/v2.0.13/Portiva_2.0.13_windows_x64.zip) |
+| Windows x64 | v2.0.14 | [EXE 安装版](https://github.com/gshu55/Portiva/releases/download/v2.0.14/Portiva_2.0.14_windows_x64-setup.exe) · [ZIP 便携版](https://github.com/gshu55/Portiva/releases/download/v2.0.14/Portiva_2.0.14_windows_x64.zip) |
 | Linux AMD64 / ARM64 | v2.0.12 | [DEB 和 TAR.GZ](https://github.com/gshu55/Portiva/releases/tag/v2.0.12) |
 | macOS Apple Silicon | v2.0.12 | [DMG 和 APP.TAR.GZ](https://github.com/gshu55/Portiva/releases/tag/v2.0.12) |
 
-校验值见发行附件中的 `SHA256SUMS.txt`；v2.0.2 补发的 Windows 安装版另见 `SHA256SUMS-windows-installer.txt`。2.x 的应用内更新继续使用本仓库的 `update-v2.json`；旧版 `latest.json` 保留 1.x 的更新信息。
+校验值见发行附件中的 `SHA256SUMS.txt`；v2.0.2 补发的 Windows 安装版另见 `SHA256SUMS-windows-installer.txt`。Windows 2.x 旧客户端通过本仓库的 `update-v2.json` 升级至 v2.0.14，之后从 `update.clm.show` 检查对应安装版或便携版的更新。`latest.json` 保留 1.x 的更新信息。
 
 Linux 官方构建以 Ubuntu 24.04 / glibc 2.39 为基线；macOS 最低为 13。macOS 应用使用 ad-hoc 签名，尚未经过 Apple 公证。
 
 ## 版本与源码
 
 Portiva 2.x 的源码不在此仓库发布，第三方组件保留各自的许可证。Portiva 1.x 的源码和原有许可证保留在对应的 `v1.*` 历史标签中。
+
+## 2.0.14 更新（Windows x64）
+
+点击已保存主机右侧的双向箭头，即可使用本地转发、反向代理和 SOCKS5。代理规则可以单独保存和启停。Windows 的更新入口保持在「设置 → 关于 → 软件更新」。
+
+[完整发布说明](docs/releases/v2.0.14.md)
 
 ## 2.0.13 更新（Windows x64）
 
